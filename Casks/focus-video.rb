@@ -1,6 +1,6 @@
 cask "focus-video" do
-  version "2.2.0"
-  sha256 "ad303751af75ac4a7b74502e0b6acad79558a71323d86eb5997cfc34b982fc2c"
+  version "2.3.1"
+  sha256 "d34e3438f115df93d2ffbddab4dfbe719b6ac4ea171bff7632912e515da02270"
 
   url "https://updates.use-focus.com/macos/Focus-Free_#{version}_universal.dmg"
   name "Focus"
